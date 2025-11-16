@@ -1,6 +1,7 @@
 # Sweet Shop Management System - Project Structure
 
 ## Location
+
 All files are located directly inside: `D:\MyProject\SSMS`
 
 ## Directory Structure
@@ -70,4 +71,3 @@ SSMS/
 ## Everything is Inside: D:\MyProject\SSMS
 
 No files are outside this directory. Everything needed for the Sweet Shop Management System is contained within the `SSMS` folder.
-
