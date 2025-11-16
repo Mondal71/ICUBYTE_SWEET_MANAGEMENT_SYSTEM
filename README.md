@@ -200,10 +200,10 @@ npm test
 - Delete sweets
 - Restock inventory
 
-**Note**: To create an admin user, you can either:
-
-1. Manually update the user's role in MongoDB
-2. Register a user and update the role using MongoDB Compass or mongo shell
+**Note**: For development convenience, the very first user who registers will be
+automatically assigned the `admin` role. After the first user, registrations will
+create regular `user` accounts by default. To promote other users to admin, edit
+the `role` field in the `users` collection using MongoDB Compass or `mongosh`.
 
 ## 📖 Usage
 
